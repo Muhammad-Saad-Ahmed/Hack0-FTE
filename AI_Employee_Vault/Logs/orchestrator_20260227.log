@@ -1,0 +1,638 @@
+2026-02-27 06:56:09,708 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 06:56:09,709 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 06:56:09,709 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 06:56:09,710 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 06:56:09,711 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 06:56:09,711 - Orchestrator - INFO - Processing 1 file(s) with Claude Code
+2026-02-27 06:56:09,717 - Orchestrator - WARNING - Claude Code not available or failed: Claude Code not installed or not in PATH
+2026-02-27 06:56:09,717 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 06:56:09,734 - Orchestrator - ERROR - Fatal error: 'charmap' codec can't decode byte 0x8f in position 354: character maps to <undefined>
+2026-02-27 07:16:15,521 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:16:15,522 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:16:15,522 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:16:15,522 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:16:15,523 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:16:15,524 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:16:15,529 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:16:15,529 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:16:15,531 - Orchestrator - ERROR - Fatal error: 'charmap' codec can't decode byte 0x8f in position 354: character maps to <undefined>
+2026-02-27 07:18:36,392 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:18:36,392 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:18:36,392 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:18:36,392 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:18:36,393 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:18:36,393 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:18:36,396 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:18:36,396 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:18:36,432 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:19:06,433 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:19:06,434 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:19:06,438 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:19:06,439 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:19:06,441 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:19:25,515 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:19:25,516 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:19:25,516 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:19:25,517 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:19:25,518 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:19:25,518 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:19:25,522 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:19:25,523 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:19:25,525 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:19:36,442 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:19:36,443 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:19:36,450 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:19:36,451 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:19:36,457 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:19:55,527 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:19:55,527 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:19:55,534 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:19:55,534 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:19:55,536 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:20:06,459 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:20:06,459 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:20:06,462 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:20:06,462 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:20:06,464 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:20:25,540 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:20:25,541 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:20:25,551 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:20:25,552 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:20:25,572 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:20:36,466 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:20:36,467 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:20:36,484 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:20:36,485 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:20:36,501 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:20:55,581 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:20:55,582 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:20:55,586 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:20:55,592 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:20:55,595 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:21:06,502 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:21:06,511 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:21:06,528 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:21:06,528 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:21:06,533 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:21:25,632 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:21:25,649 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:21:25,693 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:21:25,703 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:21:25,713 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:21:36,535 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:21:36,535 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:21:36,543 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:21:36,543 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:21:36,545 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:21:55,715 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:21:55,716 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:21:55,733 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:21:55,734 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:21:55,749 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:22:06,546 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:22:06,546 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:22:06,559 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:22:06,560 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:22:06,569 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:22:25,753 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:22:25,754 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:22:25,762 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:22:25,763 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:22:25,768 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:22:36,572 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:22:36,573 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:22:36,581 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:22:36,582 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:22:36,587 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:22:55,771 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:22:55,772 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:22:55,780 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:22:55,781 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:22:55,788 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:23:06,589 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:23:06,589 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:23:06,597 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:23:06,598 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:23:06,604 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:23:25,791 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:23:25,792 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:23:25,801 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:23:25,802 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:23:25,807 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:23:36,606 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:23:36,607 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:23:36,617 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:23:36,618 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:23:36,623 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:23:51,613 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:23:51,613 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:23:51,614 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:23:51,614 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:23:51,614 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:23:51,614 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:23:54,856 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:23:54,856 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:23:55,809 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:23:55,809 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:23:55,813 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:23:55,813 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:23:55,815 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:23:58,279 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:06,625 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:06,626 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:06,634 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:24:06,635 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:24:06,640 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:25,816 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:25,817 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:25,822 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:24:25,823 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:24:25,827 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:28,281 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:28,281 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:30,909 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:24:30,909 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:24:33,385 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:36,642 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:36,642 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:36,649 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:24:36,650 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:24:36,655 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:53,981 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:24:53,981 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:24:53,982 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:24:53,982 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:24:53,982 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:53,983 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:55,829 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:24:55,830 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:24:55,834 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:24:55,836 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:24:55,844 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:24:56,899 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:24:56,899 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:24:59,681 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:25:03,386 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:25:03,386 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:25:06,656 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:25:06,657 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:25:06,662 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:25:06,662 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:25:06,665 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:25:06,694 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:25:06,694 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:25:10,464 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:25:29,683 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:25:29,683 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:25:32,446 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:25:32,447 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:25:35,229 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:25:36,667 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:25:36,667 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:25:36,675 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:25:36,676 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:25:36,681 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:25:40,465 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:25:40,466 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:25:43,316 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:25:43,317 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:25:45,569 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:05,230 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:05,231 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:06,682 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:06,682 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:06,687 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:26:06,687 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:26:06,689 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:07,730 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:26:07,730 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:26:10,002 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:15,571 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:15,572 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:18,422 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:26:18,422 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:26:21,115 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:36,691 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:36,691 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:36,698 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:26:36,699 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:26:36,702 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:40,004 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:40,004 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:42,897 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:26:42,897 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:26:45,294 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:51,116 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:51,117 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:51,369 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:26:51,370 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:26:51,370 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:26:51,370 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:26:51,371 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:26:51,371 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:26:54,206 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:26:54,206 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:26:54,453 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:26:54,453 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:26:56,991 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:26:57,214 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:06,703 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:06,704 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:06,710 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:27:06,710 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:27:06,713 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:15,295 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:15,295 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:17,778 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:27:17,778 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:27:20,334 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:26,994 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:26,994 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:27,215 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:27,216 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:30,094 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:27:30,095 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:27:30,273 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:27:30,274 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:27:32,851 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:33,001 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:36,714 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:36,715 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:36,721 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:27:36,721 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:27:36,723 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:27:50,335 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:27:50,336 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:27:53,139 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:27:53,139 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:27:55,599 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:02,852 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:02,853 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:03,002 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:03,003 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:06,101 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:28:06,101 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:28:06,249 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:28:06,249 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:28:06,724 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:06,724 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:06,727 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:28:06,727 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:28:06,729 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:09,189 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:09,194 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:25,600 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:25,601 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:29,598 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:28:29,599 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:28:32,642 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:36,736 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:36,737 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:36,742 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:28:36,743 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:28:36,747 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:39,190 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:39,191 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:39,201 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:28:39,201 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:28:43,793 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:28:43,793 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:28:43,829 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:28:43,850 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:28:48,809 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:28:48,840 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:02,644 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:02,644 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:06,502 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:29:06,503 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:29:06,749 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:06,750 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:06,753 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:29:06,753 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:29:06,755 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:10,589 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:18,816 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:18,817 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:18,841 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:18,841 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:23,229 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:29:23,230 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:29:23,306 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:29:23,306 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:29:28,101 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:28,171 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:36,756 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:36,756 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:36,768 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:29:36,769 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:29:36,772 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:40,591 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:40,591 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:44,384 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:29:44,384 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:29:48,026 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:29:58,103 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:58,104 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:29:58,173 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:29:58,173 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:03,001 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:03,003 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:30:03,124 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:03,124 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:30:06,773 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:06,774 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:06,784 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:30:06,784 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:30:06,787 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:07,266 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:07,391 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:18,034 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:18,035 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:22,185 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:22,185 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:30:25,418 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:36,788 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:36,788 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:36,796 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:30:36,797 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:30:36,803 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:37,267 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:37,268 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:37,397 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:37,397 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:41,975 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:41,976 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:30:42,068 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:42,068 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:30:45,702 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:45,905 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:30:55,419 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:30:55,420 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:30:59,485 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:30:59,486 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:31:03,240 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:06,805 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:06,806 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:06,822 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:31:06,825 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:31:06,833 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:15,706 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:15,707 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:15,906 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:15,906 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:21,235 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:31:21,236 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:31:21,429 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:31:21,430 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:31:25,517 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:25,808 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:33,241 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:33,242 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:36,834 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:36,835 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:36,838 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:31:36,838 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:31:36,840 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:38,974 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:31:38,974 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:31:42,380 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:31:55,518 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:55,518 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:31:55,813 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:31:55,813 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:00,676 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:00,676 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:01,019 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:01,020 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:05,014 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:05,549 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:06,852 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:06,852 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:06,867 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:32:06,868 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:32:06,871 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:12,382 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:12,383 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:16,338 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:16,338 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:20,040 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:35,017 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:35,017 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:35,550 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:35,550 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:36,872 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:36,872 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:36,881 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:32:36,881 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:32:36,883 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:39,833 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:39,833 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:40,429 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:40,429 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:43,971 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:44,869 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:32:50,046 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:32:50,047 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:32:53,740 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:32:53,740 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:32:57,472 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:06,917 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:06,919 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:06,929 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:33:06,931 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:33:06,949 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:14,871 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:14,872 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:17,839 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:33:17,839 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:33:20,267 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:27,474 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:27,475 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:30,059 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:33:30,059 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:33:32,398 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:36,450 - Orchestrator - INFO - Orchestrator initialized
+2026-02-27 07:33:36,450 - Orchestrator - INFO - Vault path: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault
+2026-02-27 07:33:36,450 - Orchestrator - INFO - Starting Orchestrator
+2026-02-27 07:33:36,450 - Orchestrator - INFO - Check interval: 30 seconds
+2026-02-27 07:33:36,451 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:36,451 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:36,950 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:36,950 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:36,953 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:33:36,954 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:33:36,956 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:39,350 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:33:39,351 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:33:42,258 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:33:50,269 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:33:50,269 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:33:52,719 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:33:52,719 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:33:55,216 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:02,399 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:02,401 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:05,005 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:34:05,005 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:34:06,957 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:06,957 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:06,960 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:34:06,961 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:34:06,962 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:07,396 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:12,260 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:12,260 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:14,807 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:34:14,807 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:34:17,077 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:25,218 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:25,219 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:28,599 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:34:28,599 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:34:32,000 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:36,967 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:36,967 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:36,980 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:34:36,981 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:34:36,988 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:37,400 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:37,406 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:41,077 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:34:41,077 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:34:47,082 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:34:47,083 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:34:47,185 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:34:51,123 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:34:51,123 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:34:54,532 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:02,034 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:02,035 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:07,048 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:07,048 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:07,098 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:35:07,098 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:35:07,100 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:07,358 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:35:07,358 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:35:10,163 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:17,186 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:17,187 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:21,258 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:35:21,258 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:35:24,294 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:24,533 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:24,534 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:28,869 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:35:28,869 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:35:31,746 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:37,102 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:37,102 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:37,112 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:35:37,113 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:35:37,119 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:40,164 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:40,165 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:43,138 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:35:43,139 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:35:45,963 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:35:54,296 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:35:54,296 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:35:57,132 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:35:57,133 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:35:59,582 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:01,782 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:01,783 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:04,754 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:36:04,754 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:36:07,120 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:07,120 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:07,124 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:36:07,124 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:36:07,127 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:07,538 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:15,965 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:15,966 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:20,016 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:36:20,017 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:36:23,585 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:29,614 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:29,638 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:37,129 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:37,130 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:37,135 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:36:37,135 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:36:37,138 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:37,546 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:37,546 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:38,452 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:36:38,453 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:36:44,218 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:36:44,218 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:36:44,682 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:48,170 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:36:53,586 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:36:53,586 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:36:57,151 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:36:57,151 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:00,861 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:07,143 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:07,143 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:07,148 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:37:07,149 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:37:07,152 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:14,684 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:14,685 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:18,107 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:37:18,107 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:18,175 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:18,176 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:21,132 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:21,205 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:37:21,206 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:23,803 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:30,862 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:30,862 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:35,313 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:37:35,313 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:37,154 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:37,155 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:37,158 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:37:37,158 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:37:37,160 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:38,695 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:37:51,135 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:51,135 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:53,805 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:37:53,805 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:37:54,571 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:37:54,571 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:58,152 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:37:58,152 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:37:59,019 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:02,564 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:07,178 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:07,178 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:38:07,182 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:38:07,182 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:38:07,184 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:08,696 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:08,697 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:38:12,262 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:38:12,262 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:38:15,839 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:29,035 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:29,080 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:38:32,566 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:32,566 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:38:37,200 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:37,200 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code
+2026-02-27 07:38:37,214 - Orchestrator - WARNING - Qwen Code not available or failed: Qwen Code not installed or not in PATH
+2026-02-27 07:38:37,219 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:38:37,227 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:40,331 - Orchestrator - WARNING - Qwen Code not available or failed: Command '['qwen.cmd', '--version']' timed out after 10 seconds
+2026-02-27 07:38:40,331 - Orchestrator - INFO - Files remain in Needs_Action for manual processing
+2026-02-27 07:38:40,335 - Orchestrator - INFO - Dashboard updated
+2026-02-27 07:38:42,196 - Orchestrator - INFO - Qwen Code available: 0.10.6
+2026-02-27 07:38:42,196 - Orchestrator - INFO - Running: qwen.cmd --cwd E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\_current_prompt.md
+2026-02-27 07:38:45,850 - Orchestrator - INFO - Found 1 pending item(s)
+2026-02-27 07:38:45,850 - Orchestrator - INFO - Processing 1 file(s) with Qwen Code

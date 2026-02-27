@@ -1,0 +1,5 @@
+2026-02-27 06:52:26,949 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-27 06:52:26,949 - FileSystemWatcher - INFO - Monitoring folder: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\Inbox
+2026-02-27 06:52:26,953 - FileSystemWatcher - ERROR - Fatal error: name 'time' is not defined
+2026-02-27 06:53:31,372 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-27 06:53:31,373 - FileSystemWatcher - INFO - Monitoring folder: E:\hackthaon\FTE\YT-FTE-CLASS\Hack0-FTE\AI_Employee_Vault\Inbox
